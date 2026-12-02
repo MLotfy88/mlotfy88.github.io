@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Users2, Film, Rocket, CheckCircle2 } from 'lucide-react';
+import { Users2, Film, Rocket, CheckCircle2, ExternalLink } from 'lucide-react';
 import { eventsData, mediaProductionData, venturesData } from '../data/eventsMedia';
 
 export const EventsMediaSection: React.FC = () => {
@@ -217,6 +217,34 @@ export const EventsMediaSection: React.FC = () => {
                   <p style={{ fontSize: '0.84rem', color: 'var(--text-secondary)', lineHeight: 1.5, margin: 0 }}>
                     <strong style={{ color: 'var(--text-muted)' }}>Operational Scope: </strong>{item.scope}
                   </p>
+                  {item.links && item.links.length > 0 && (
+                    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', marginTop: '12px', paddingTop: '10px', borderTop: '1px solid rgba(255, 255, 255, 0.06)' }}>
+                      {item.links.map((lnk, lIdx) => (
+                        <a
+                          key={lIdx}
+                          href={lnk.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          style={{
+                            display: 'inline-flex',
+                            alignItems: 'center',
+                            gap: '5px',
+                            fontSize: '0.75rem',
+                            fontWeight: 600,
+                            padding: '4px 10px',
+                            borderRadius: '4px',
+                            backgroundColor: 'rgba(13, 148, 136, 0.16)',
+                            border: '1px solid rgba(20, 184, 166, 0.35)',
+                            color: '#5EEAD4',
+                            textDecoration: 'none',
+                          }}
+                        >
+                          <span>{lnk.label}</span>
+                          <ExternalLink size={12} />
+                        </a>
+                      ))}
+                    </div>
+                  )}
                 </div>
               ))}
             </div>
