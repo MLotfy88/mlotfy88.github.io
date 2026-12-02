@@ -126,7 +126,7 @@ export const capabilityDomains: CapabilityDomain[] = [
     evidence: [
       "Directed 20+ conferences and events, including Cairo Derma International (500+ attendees) and Vascular Surgery Annual Congress.",
       "Co-Founded TEDx Zagazig (first in Sharkia), directing stage execution, media production, and 400+ attendees.",
-      "5 years (2014–2019) in commercial television production logistics for Vodafone, Huawei G8, Jumia, and Cairo Festival City."
+      "4 yrs 7 mos (2014–Jul 2018) across 16+ TVCs, TV programs, documentaries & short films (Vodafone, Almarai, Cairo Festival City, Huawei G8, Jumia, Rowad Al-Amaal, The Mist)."
     ]
   },
   {

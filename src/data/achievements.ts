@@ -124,11 +124,11 @@ export const achievementsData: AchievementItem[] = [
   },
   {
     id: "media-01-brands",
-    metric: "8+ Brands",
-    title: "Commercial Film & TV Productions",
+    metric: "16+ Credits",
+    title: "Commercial Film, TV & Documentary Productions",
     category: "Media",
-    context: "2014 – 2019 (5 Years)",
-    story: "Assistant Production Manager, Location Manager, and Assistant Director managing 50+ personnel crews for Vodafone, Huawei G8, Sudocrem, Jumia, and Cairo Festival City.",
+    context: "2014 – Jul 2018 (4 Yrs 7 Mos)",
+    story: "Assistant Production Manager, Assistant Director, and Location Manager managing 50+ personnel crews across 16+ productions including Vodafone, Almarai, Cairo Festival City, Huawei G8, Jumia, Sudocrem, Beit El Zakah, Rowad Al-Amaal, The Mist, and Zkryat.",
     evidence: "Master Dossier Section 5.8 & Production Call Sheets"
   }
 ];

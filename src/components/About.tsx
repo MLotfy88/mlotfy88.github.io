@@ -119,7 +119,7 @@ export const About: React.FC = () => {
                 2. Rigorous Financial Stewardship
               </h4>
               <p style={{ fontSize: '0.9rem', color: 'var(--text-muted)', lineHeight: 1.6, margin: 0 }}>
-                Operations without financial literacy is blind. Managing departmental P&L, analyzing procedure-level contribution margins, and verifying 100% of vendor statements delivered +56.3% net profit expansion and mitigated &gt;70% macroeconomic cost inflation.
+                Operations without financial literacy is blind. Managing departmental P&amp;L across 2,160 audited cases (EGP 43.54M revenue / EGP 14.12M net profit), analyzing procedure-level contribution margins, and verifying 100% of vendor statements delivered +53.3% 2-year net profit growth (+56.3% H1 YoY) while absorbing +67.4% cumulative direct cost inflation.
               </p>
             </div>
 
@@ -134,7 +134,7 @@ export const About: React.FC = () => {
                 3. High-Acuity Calm Under Pressure
               </h4>
               <p style={{ fontSize: '0.9rem', color: 'var(--text-muted)', lineHeight: 1.6, margin: 0 }}>
-                Emergency ST-elevation myocardial infarctions (STEMI), sudden equipment faults, or critical vendor stock shortages require composed, rapid, and decisive coordination. Maintaining zero procedure cancellations across 30+ months is proof of this composure.
+                Emergency ST-elevation myocardial infarctions (STEMI), sudden equipment faults, or critical vendor stock shortages require composed, rapid, and decisive coordination. Maintaining zero procedure cancellations across 36+ consecutive months is proof of this composure.
               </p>
             </div>
 

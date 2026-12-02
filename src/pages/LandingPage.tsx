@@ -28,12 +28,12 @@ export const LandingPage: React.FC = () => {
   }, []);
 
   const careerMetrics = [
-    { label: "Net Profit Growth YoY", value: "+56.3%", note: "EGP 2,978,995 in H1 2025 vs EGP 1,905,803 in H1 2024 · Official Financial Records", highlight: true },
-    { label: "Revenue Expansion YoY", value: "+65.5%", note: "Cath Lab gross revenue grew from EGP 5.85M to EGP 9.68M", highlight: true },
-    { label: "Supply Failure Cancellations", value: "ZERO", note: "30+ consecutive months with 100% procedure readiness", highlight: true },
-    { label: "Operational Oversight", value: "~45 Personnel", note: "Direct management of 5–10 accounting/operations staff, with broader operational oversight across ~45 personnel" },
-    { label: "Direct Events Executed", value: "20+ Events", note: "Zagazig Med Faculty congresses, Cairo Derma, TEDx Zagazig" },
-    { label: "Multi-Sector Experience", value: "15+ Years", note: "Healthcare clinical operations, FMCG warehousing, commercial media (2008 – 2026)" }
+    { label: "3-Yr Net Profit (FY23–25)", value: "EGP 14.12M", note: "+53.3% 2-yr growth (EGP 3.62M → 4.96M → 5.55M) · 32.44% margin (+56.3% H1 YoY) · 2,160 Audited Cases", highlight: true },
+    { label: "3-Yr Cumulative Revenue", value: "EGP 43.54M", note: "+62.8% revenue growth (+27.6% CAGR: EGP 11.01M → 14.61M → 17.92M)", highlight: true },
+    { label: "Supply Failure Cancellations", value: "ZERO", note: "36+ consecutive months with ~100% readiness across EGP 29.42M direct spend", highlight: true },
+    { label: "Operational Oversight", value: "~45 Personnel", note: "Direct management of 5–10 core staff, with broader oversight across ~45 personnel" },
+    { label: "Direct Events & Media", value: "20+ Events", note: "Zagazig Med Faculty congresses, Cairo Derma, TEDx Zagazig & 16+ media production credits" },
+    { label: "Multi-Sector Experience", value: "15+ Years", note: "Healthcare ops, supply chain, procurement, FMCG warehousing, commercial media (2008 – 2026)" }
   ];
 
   const rolePathways = [
@@ -43,11 +43,11 @@ export const LandingPage: React.FC = () => {
       badge: "Target Role: Healthcare Operations Director",
       title: "Healthcare Operations Leadership",
       subtitle: "Cardiac Catheterization Unit · Clinical Workflows · Zero Supply Disruptions",
-      description: "Operational leadership of a high-volume interventional Cardiac Catheterization Unit (operating range 90–140 cases/mo; ~66 avg/mo), delivering +56.3% YoY net profit growth and zero procedural cancellations across 30+ months.",
+      description: "Operational leadership of a high-volume interventional Cardiac Catheterization Unit (2,160 audited cases across 36 months; 90–140 total procedures/month), delivering EGP 14.12M net profit (+53.3% growth; +56.3% H1 YoY) and zero supply cancellations across 36+ months.",
       metrics: [
-        { label: "Net Profit YoY", value: "+56.3%" },
-        { label: "Monthly Procedures", value: "90–140" },
-        { label: "Supply Cancellations", value: "ZERO (30+ Mos)" },
+        { label: "3-Yr Net Profit", value: "EGP 14.12M" },
+        { label: "Audited Cases", value: "2,160 (90–140/mo)" },
+        { label: "Supply Cancellations", value: "ZERO (36+ Mos)" },
       ],
       cvPdf: "./cv/Mahmoud_Lotfy_CV_Healthcare_Operations.pdf"
     },
@@ -56,11 +56,11 @@ export const LandingPage: React.FC = () => {
       icon: Truck,
       badge: "Target Role: Supply Chain Manager",
       title: "Supply Chain Management",
-      subtitle: "Procedure-Linked Demand Models · 1-Hour SLAs · Zero Stockouts",
-      description: "Engineered procedure-linked demand forecasting models that reduced emergency purchasing by 40–60%, maintained 100% stock availability for 3 fiscal years, and enforced 1-Hour emergency vendor SLAs.",
+      subtitle: "The Third Factor · Procedure-Linked Demand · Zero Stockouts",
+      description: "Engineered procedure-linked demand forecasting and \"The Third Factor\" market model (Consumption + Reorder Points + Market Conditions), cutting emergency purchasing 40–60% across EGP 29.42M direct spend with 1-Hour MAX vendor SLAs.",
       metrics: [
         { label: "Emergency Orders", value: "-40% to -60%" },
-        { label: "Stock Availability", value: "100%" },
+        { label: "Stock Availability", value: "100% (36+ Mos)" },
         { label: "Vendor SLA", value: "1-Hr MAX" },
       ],
       cvPdf: "./cv/Mahmoud_Lotfy_CV_Supply_Chain.pdf"
@@ -70,12 +70,12 @@ export const LandingPage: React.FC = () => {
       icon: ShoppingBag,
       badge: "Target Role: Procurement Manager / Director",
       title: "Procurement & Strategic Sourcing",
-      subtitle: "3-Criteria Sign-Off · Currency Crisis Resilience · Contract Auditing",
-      description: "Instituted a 3-criteria procurement sign-off protocol, audited 100% of supplier invoices against master price books, and mitigated >70% currency-driven inflation through forward volume commitments.",
+      subtitle: "Total-Value Procurement · FX Crisis Resilience · 3-Criteria Sign-Off",
+      description: "Governed EGP 29.42M in 3-year direct spend under a 6-dimension Total-Value Procurement framework, absorbing +67.4% cumulative cost inflation (~70% consumables) across severe FX shocks while cutting overdue balances 20–30%.",
       metrics: [
-        { label: "Inflation Mitigated", value: ">70%" },
+        { label: "Direct Spend", value: "EGP 29.42M" },
+        { label: "Cost Inflation Absorbed", value: "+67.4% (~70%)" },
         { label: "Overdue Balances Cut", value: "20–30%" },
-        { label: "Invoices Verified", value: "100%" },
       ],
       cvPdf: "./cv/Mahmoud_Lotfy_CV_Procurement.pdf"
     },
@@ -84,12 +84,12 @@ export const LandingPage: React.FC = () => {
       icon: Briefcase,
       badge: "Target Role: Business Operations Lead / Director",
       title: "Business Operations Leadership",
-      subtitle: "Full P&L Stewardship (~20% Revenue) · Systemic Scaling · Margin Protection",
-      description: "Led departmental P&L accountability contributing ~20% of hospital revenue, restructured operations through a 7-step execution framework, and delivered compounding profit expansion.",
+      subtitle: "Full P&L Stewardship · The Three Lenses · Margin Expansion",
+      description: "Scaled departmental P&L to EGP 43.54M revenue (+62.8%) and EGP 14.12M net profit (+53.3%; 32.44% margin) across 36 audited months, cutting loss-making cases from 9.87% to 1.78%–3.40% and achieving +141.2% referral profit growth (250% ROMI).",
       metrics: [
-        { label: "Hospital Revenue", value: "~20%" },
+        { label: "3-Yr Revenue", value: "EGP 43.54M" },
+        { label: "3-Yr Profit Growth", value: "+53.3%" },
         { label: "Systems Built", value: "4 Platforms" },
-        { label: "Net Profit YoY", value: "+56.3%" },
       ],
       cvPdf: "./cv/Mahmoud_Lotfy_CV_Business_Operations.pdf"
     },
@@ -98,11 +98,11 @@ export const LandingPage: React.FC = () => {
       icon: Calendar,
       badge: "Target Role: Events & Conferences Director",
       title: "Events & Conference Operations",
-      subtitle: "20+ Executed Events · Zagazig Med Faculty & Cairo Derma · TEDx Zagazig Co-Founder",
-      description: "Directed 20+ large-scale events and medical congresses for Zagazig University Faculty of Medicine and Egyptian medical societies, co-founded TEDx Zagazig, and spent 5 years in commercial media production.",
+      subtitle: "20+ Executed Events · Zagazig Med Faculty & Cairo Derma · 16+ Media Credits",
+      description: "Directed 20+ large-scale events and medical congresses for Zagazig University Faculty of Medicine and Egyptian medical societies, co-founded TEDx Zagazig, and spent 4 yrs 7 mos across 16+ TVCs, TV shows, documentaries, and films.",
       metrics: [
         { label: "Executed Events", value: "20+ Events" },
-        { label: "Live Production", value: "5 Years" },
+        { label: "Media Production", value: "16+ Credits" },
         { label: "Job Fair Scale", value: "2,000+ Attendees" },
       ],
       cvPdf: "./cv/Mahmoud_Lotfy_CV_Events_Conferences.pdf"
@@ -121,7 +121,7 @@ export const LandingPage: React.FC = () => {
       phase: "Phase 1: High-Stakes Live Execution & Media Production",
       period: "2011 – 2014",
       domain: "Events, Media Production & Entrepreneurship",
-      narrative: "Organized premier medical congresses for Zagazig University Faculty of Medicine departments (Vascular Surgery, Cairo Derma) and co-founded TEDx Zagazig. Directed on-site operations for high-budget commercial TV campaigns (Vodafone, Huawei) managing 50+ personnel crews under extreme time sensitivity and financial penalties.",
+      narrative: "Organized premier medical congresses for Zagazig University Faculty of Medicine departments (Vascular Surgery, Cairo Derma) and co-founded TEDx Zagazig. Directed on-site operations across 16+ commercial TV campaigns, TV shows, documentaries, and films (Vodafone, Almarai, Cairo Festival City, Jumia, Huawei G8, Rowad Al-Amaal) managing 50+ personnel crews under strict production penalties.",
       takeaway: "Mastered high-tempo execution, stakeholder protocol, and zero-defect live delivery."
     },
     {
@@ -135,7 +135,7 @@ export const LandingPage: React.FC = () => {
       phase: "Phase 3: Specialized Healthcare Operations & P&L Leadership",
       period: "2018 – 2026",
       domain: "Healthcare Clinical Administration & Cath Lab (Al-Obour Hospital)",
-      narrative: "Directed end-to-end clinical operations of a high-volume Cardiac Catheterization Unit (operating range 90–140 procedures/month) with full P&L ownership representing ~20% of hospital revenue. Delivered +56.3% YoY net profit growth and zero supply failure cancellations across 30+ months under >70% currency-driven cost inflation.",
+      narrative: "Directed end-to-end clinical operations of a high-volume Cardiac Catheterization Unit across 2,160 audited cases (36 consecutive months; 90–140 procedures/month) with full P&L ownership (~20% hospital financial contribution). Delivered EGP 43.54M revenue (+62.8%) and EGP 14.12M net profit (+53.3% 2-yr growth; 32.44% margin) with zero supply-failure cancellations across 36+ months despite +67.4% cumulative direct cost inflation (~70% consumables).",
       takeaway: "Integrated financial discipline, clinical governance, and mission-critical supply resilience."
     }
   ];

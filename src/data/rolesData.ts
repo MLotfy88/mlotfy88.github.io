@@ -94,13 +94,13 @@ export const rolesData: Record<string, RoleData> = {
       },
       {
         id: "zero-supply-failure",
-        title: "Zero Supply Cancellations for 30+ Consecutive Months",
+        title: "Zero Supply Cancellations for 36+ Consecutive Months",
         subtitle: "Securing Mission-Critical Stents and Catheters in a Crisis",
         problem: "High-value cardiovascular consumables (drug-eluting stents, balloon catheters, guidewires) were historically ordered reactively. In a field where an unavailable stent during emergency PCI is life-threatening, stockouts meant canceled surgeries or frantic spot purchases at 40% surcharges.",
         whatISaw: "Procurement orders were disconnected from the upcoming surgical backlog and consultant preferences. Supplier delivery delays were accepted as unavoidable market conditions.",
         whatIDid: "Built a dynamic procedure-linked demand forecasting model that tied replenishment directly to scheduled cases and historical consumption velocity. Negotiated a binding 1-Hour MAX emergency response SLA with primary device vendors and established dual-sourcing agreements for all critical codes.",
         whatIBuilt: "Custom Web-based Inventory Management Platform with barcode scanning, automated reorder thresholds, and consignment audit ledgers.",
-        result: "Zero procedure cancellations due to supply failure across 30+ consecutive months, 100% critical stock availability, and a 40–60% reduction in emergency spot orders.",
+        result: "Zero procedure cancellations due to supply failure across 36+ consecutive months, 100% critical stock availability, and a 40–60% reduction in emergency spot orders.",
         demonstrates: "Healthcare supply chain mastery, patient safety prioritization, demand forecasting, and vendor contract governance."
       },
       {
@@ -230,7 +230,7 @@ export const rolesData: Record<string, RoleData> = {
         whatISaw: "Suppliers treated emergency requests with casual response times (4 to 8 hours), jeopardizing acute emergency PCI cases.",
         whatIDid: "Leveraged our high purchasing volume to negotiate a structured consignment partnership with our 3 primary multinational suppliers. Instituted contractually binding Service Level Agreements requiring emergency delivery within a committed 60-minute response window, backed by regular inventory rotation audits.",
         whatIBuilt: "Vendor SLA Performance Scorecard and an emergency dispatch protocol connecting on-call catheterization nursing with vendor courier hubs.",
-        result: "Secured emergency access to required specialized device sizes within the agreed 60-minute SLA, with zero clinical delays recorded across 30+ months.",
+        result: "Secured emergency access to required specialized device sizes within the agreed 60-minute SLA, with zero clinical delays recorded across 36+ months.",
         demonstrates: "Vendor contract negotiation, SLA governance, emergency logistics, and strategic supplier partnerships."
       },
       {
@@ -241,7 +241,7 @@ export const rolesData: Record<string, RoleData> = {
         whatISaw: "Severe national foreign currency shortages and import delivery backlogs threatened surgical device availability across the region.",
         whatIDid: "Acted preemptively: established dual-sourcing agreements for all top-20 critical surgical codes; negotiated forward volume commitments locking in price books; and prioritized cash settlements for essential life-saving consignments.",
         whatIBuilt: "Consignment Consumption Audit Protocol ensuring instantaneous credit reconciliation for suppliers upon item implantation.",
-        result: "The unit maintained 100% critical stock availability and achieved zero surgical cancellations throughout the severe foreign currency crisis across 30+ consecutive months.",
+        result: "The unit maintained 100% critical stock availability and achieved zero surgical cancellations throughout the severe foreign currency crisis across 36+ consecutive months.",
         demonstrates: "Macroeconomic crisis navigation, dual-sourcing redundancy, supply continuity, and financial risk mitigation."
       }
     ],
@@ -262,7 +262,7 @@ export const rolesData: Record<string, RoleData> = {
           name: "Automated Reorder Threshold Engine",
           tech: "Demand-Linked Reorder Rules · Real-time Alerts",
           description: "Triggers automated replenishment alerts when critical stent or catheter inventory crosses calculated safety stock lines.",
-          impact: "Maintained continuous stock availability and avoided stockouts for 30+ consecutive months."
+          impact: "Maintained continuous stock availability and avoided stockouts for 36+ consecutive months."
         }
       ]
     },
@@ -281,7 +281,7 @@ export const rolesData: Record<string, RoleData> = {
         location: "Zagazig, Sharkia, Egypt",
         summary: "Direct governance of end-to-end medical device supply chains, vendor consignment agreements, and inventory control.",
         highlights: [
-          "Zero procedure cancellations due to supply failure across 30+ consecutive months",
+          "Zero procedure cancellations due to supply failure across 36+ consecutive months",
           "Reduced emergency spot-purchasing by 40–60% through procedure-linked demand modeling",
           "Negotiated 1-Hour MAX emergency delivery response SLA with primary medical device vendors",
           "Maintained 100% critical stock availability under >70% currency-driven cost inflation"
@@ -352,7 +352,7 @@ export const rolesData: Record<string, RoleData> = {
         whatISaw: "Suppliers were prioritizing delivery to clients who accepted immediate spot rate increases, while institutional clients who had no alternative vendors faced delivery embargoes.",
         whatIDid: "Leveraged annual volume commitments to secure price stabilization clauses with core multinational distributors. Introduced secondary and tertiary certified suppliers for every critical surgical item code, creating competitive tension. Implemented weekly price-indexing reviews linked to official exchange rates rather than arbitrary supplier markups.",
         whatIBuilt: "Multi-Tier Supplier Redundancy Matrix and Dynamic Currency Exposure Model.",
-        result: "Maintained performance despite >70% macroeconomic inflation, containing total expenditure growth to +69.9% and enabling our unit to deliver +56.3% net profit growth during the economic crisis.",
+        result: "Absorbed +67.4% cumulative 3-year direct cost inflation (~70% consumable surge) across EGP 29.42M in direct spend while scaling net profit +53.3% (EGP 14.12M total; +56.3% YoY in H1 2025 multi-category audit).",
         demonstrates: "Strategic sourcing, contract negotiation, vendor diversification, and macro-financial defense."
       },
       {
@@ -405,7 +405,7 @@ export const rolesData: Record<string, RoleData> = {
         highlights: [
           "Instituted mandatory 3-criteria sign-off protocol, eliminating uncontracted supplier surcharges",
           "Audited 100% of vendor invoices against master price books with zero compliance gaps",
-          "Mitigated >70% currency inflation while protecting departmental operating profit margins (+56.3%)",
+          "Absorbed +67.4% direct cost inflation across EGP 29.42M direct spend while delivering +53.3% 2-year profit growth (EGP 14.12M; +56.3% H1 YoY)",
           "Restructured outstanding supplier and payor balances, reducing overdue amounts by 20–30%"
         ]
       },
@@ -469,12 +469,12 @@ export const rolesData: Record<string, RoleData> = {
       {
         id: "compounding-discipline",
         title: "3 Years of Compounding Discipline",
-        subtitle: "How Daily Small Habits Drove +56.3% Net Profit Growth",
+        subtitle: "How Daily Disciplines Drove +53.3% Profit & +62.8% Revenue Growth (FY 2023–2025)",
         problem: "Organizations often search for magic-bullet restructuring initiatives while ignoring the daily leakages—unbilled consumables, uncollected patient balances, minor vendor overcharges, and untracked idle hours—that quietly bleed operational margin.",
         whatISaw: "No single catastrophic failure was hurting profitability; instead, a hundred micro-inefficiencies were compounding every single day.",
         whatIDid: "Instituted the 7-Step Operational Framework: daily reconciliation of clinical consumption vs cashiering; weekly vendor invoice audits; bi-weekly nursing KPI reviews; and monthly surgical volume mix reviews. Held every departmental stakeholder accountable to clear, quantifiable metrics.",
         whatIBuilt: "Unified Daily Management Reporting Rhythm and Executive Dashboard.",
-        result: "Turned the unit from an administrative challenge into Al-Obour Hospital's most profitable asset: +56.3% net profit growth and +65.5% gross revenue expansion.",
+        result: "Turned the unit into Al-Obour Hospital's growth engine across 2,160 audited cases: EGP 43.54M revenue (+62.8%) and EGP 14.12M net profit (+53.3%, 32.44% margin; +56.3% YoY H1 2025).",
         demonstrates: "Operational discipline, performance management, compounding improvement, and cultural change."
       },
       {
@@ -506,7 +506,7 @@ export const rolesData: Record<string, RoleData> = {
           name: "Consumable Inventory & Reorder System",
           tech: "Web Application · Barcode Scanning",
           description: "Real-time stock ledger for stents, balloons, and guide wires with automated safety stock thresholds.",
-          impact: "Achieved zero supply failure cancellations across 30+ consecutive months."
+          impact: "Achieved zero supply failure cancellations across 36+ consecutive months."
         },
         {
           name: "Medical Diagnostic Reporting Engine",
@@ -602,9 +602,9 @@ export const rolesData: Record<string, RoleData> = {
       { label: "Total Executed Events", value: "20+ Events", note: "Academic congresses, medical symposia, large-scale recruitment fairs, and brand activations", highlight: true },
       { label: "Medical Conferences", value: "Multiple Depts", note: "Zagazig University Faculty of Medicine departmental congresses (Vascular Surgery, Cairo Derma, etc.)", highlight: true },
       { label: "TEDx Platform Co-Founder", value: "TEDx Zagazig", note: "Brought official global TED license to Sharkia for the first time", highlight: true },
-      { label: "Commercial Media Track Record", value: "5 Years", note: "8+ major national brands (Vodafone, Huawei, Cairo Festival City, Jumia)" },
+      { label: "Commercial Media Track Record", value: "16+ Titles", note: "20+ credits across Vodafone, Almarai, Cairo Festival City, Huawei G8, Jumia, Sudocrem, DMC" },
       { label: "Job Fair Scale Directed", value: "2,000+ Attendees", note: "Zagazig University Career Center premier recruitment forum (30+ corporate sponsors)" },
-      { label: "Live Production Span", value: "5 Years", note: "Assistant Production & Location Manager on 8+ major commercial TV campaigns" }
+      { label: "Live Production Span", value: "4 Yrs 7 Mos", note: "Assistant Production Manager, Assistant Director & Location Manager (2014–Jul 2018)" }
     ],
     stories: [
       {
@@ -631,11 +631,11 @@ export const rolesData: Record<string, RoleData> = {
       },
       {
         id: "media-production-discipline",
-        title: "5 Years on High-Budget Commercial Television Sets",
+        title: "4+ Years on High-Budget Commercial TV, Show & Film Sets",
         subtitle: "Managing 50+ Crew Members Under Severe Time Penalties",
-        problem: "Commercial film production sets (Vodafone, Huawei, El Mara3y) operate under extreme financial burn-rates. Every hour of location delay or permit confusion costs tens of thousands of pounds in crew overtime and equipment penalties.",
+        problem: "Commercial film, TV show, and documentary sets (Vodafone, Almarai, Huawei, Cairo Festival City) operate under extreme financial burn-rates. Every hour of location delay or permit confusion costs tens of thousands of pounds in crew overtime and equipment penalties.",
         whatISaw: "Location logistics, public crowd management, and police/municipal permits are where high-budget commercials succeed or fail.",
-        whatIDid: "Operated as Assistant Production Manager and Location Manager across 8+ major national campaigns (2014–2019). Managed municipal permits, closed public streets, coordinated vehicle fleets, and directed on-set safety for crews of 50+ personnel.",
+        whatIDid: "Operated as Assistant Production Manager (2014–Jul 2018), Assistant Director (2016–Jul 2018), and Location Manager (2016–2017) across 16+ productions / 20+ credits including TVCs, Rowad Al-Amaal, DMC Bayoumi Effendi, The Mist, and Zkryat. Managed municipal permits, closed public streets, coordinated vehicle fleets, and directed on-set safety for crews of 50+ personnel.",
         whatIBuilt: "Daily Call Sheets, Location Security Protocols, and Emergency Contingency Plans.",
         result: "Completed 100% of commercial shoots on schedule with zero municipal shutdowns or safety incidents.",
         demonstrates: "High-pressure operations, crisis negotiation, municipal diplomacy, and large-crew coordination."
@@ -670,11 +670,11 @@ export const rolesData: Record<string, RoleData> = {
     ],
     timeline: [
       {
-        period: "2014 – 2019",
-        role: "Media Production Manager / Location Manager",
-        organization: "Commercial Television & Advertising Productions",
+        period: "2014 – Jul 2018",
+        role: "Media Production Professional (APM / Asst. Director / Location Manager)",
+        organization: "Commercial Television, Shows, Documentaries & Film Productions",
         location: "Cairo & Nationwide, Egypt",
-        summary: "On-site operations, location logistics, municipal permits, and 50+ personnel crews for major national commercial productions (Vodafone, Huawei, Jumia, Cairo Festival City).",
+        summary: "On-site operations, direction support, location logistics, permits, and 50+ personnel crews across 16+ shipped productions (Vodafone, Almarai, Cairo Festival City, Huawei G8, Jumia, Sudocrem, Beit El Zakah, Rowad Al-Amaal, The Mist, Zkryat).",
         highlights: [
           "Managed location permitting, security diplomacy, and crowd control for major national TVCs",
           "Delivered 100% on-schedule and on-budget shooting schedules under strict time penalties"

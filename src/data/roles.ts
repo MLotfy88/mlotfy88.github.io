@@ -224,7 +224,7 @@ export const roleLenses: RoleLens[] = [
     number: "09",
     title: "Creative / Media / Production",
     subtitle: "High-Budget Commercial Film Production Logistics & Location Direction",
-    pitch: "5 years (2014–2019) across high-budget commercial television and advertising sets (Vodafone, Huawei, Jumia, Cairo Festival City). Operating as Assistant Production Manager, Location Manager, and Assistant Director under extreme time sensitivity and financial penalties.",
+    pitch: "4 yrs 7 mos (2014–Jul 2018; broader creative direction spanning 2014–2019) across 16+ commercial television, program, documentary, and film sets (Vodafone, Almarai, Cairo Festival City, Huawei G8, Jumia, Sudocrem, Beit El Zakah, Rowad Al-Amaal, The Mist). Operating as Assistant Production Manager, Assistant Director, and Location Manager under extreme time sensitivity and financial penalties.",
     focusAreas: [
       "Commercial Television & Film Logistics",
       "Crew Coordination & Daily Call Sheets (50+ Crew)",

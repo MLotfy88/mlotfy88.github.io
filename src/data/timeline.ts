@@ -75,14 +75,14 @@ export const timelineEvents: TimelineEvent[] = [
   },
   {
     id: "media-production-period",
-    period: "2014 – 2019",
+    period: "2014 – Jul 2018",
     yearStart: 2014,
-    yearEnd: 2019,
-    role: "Media Production (Assistant Production Manager, Location Manager, Asst. Director)",
-    organization: "Commercial Television & Advertising Productions",
+    yearEnd: 2018,
+    role: "Media Production (Assistant Production Manager, Assistant Director, Location Manager)",
+    organization: "Commercial Television, Shows, Documentaries & Film Productions",
     location: "Cairo & Nationwide, Egypt",
     domain: "Media",
-    summary: "Led on-site logistics, location permitting, safety, and 50+ personnel crews for major national commercial productions (Vodafone, Huawei G8, Jumia, Cairo Festival City).",
+    summary: "Led on-site logistics, location permitting, safety, and 50+ personnel crews across 16+ shipped productions (Vodafone, Almarai, Cairo Festival City, Huawei G8, Jumia, Sudocrem, Beit El Zakah, Rowad Al-Amaal, The Mist, Zkryat).",
     highlights: [
       "Managed on-site operations, location permitting, and safety for crews of 50+ personnel",
       "Delivered 100% on-schedule and on-budget shooting schedules under strict time penalties"
