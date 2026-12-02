@@ -14,80 +14,80 @@ export interface MultiYearDataPoint {
 export const financialMetrics = {
   comparison: [
     {
-      growth: "+56.3%",
-      metric: "Net Profitability Growth",
-      context: "Departmental net profit reached EGP 2,978,995 in H1 2025 (vs EGP 1,905,803 in H1 2024), documented in official hospital financial statements."
+      growth: "EGP 14.12M",
+      metric: "3-Year Audited Net Profit",
+      context: "FY 2023–2025 Cardiology Ledger (2,160 cases): EGP 3.62M (2023) → EGP 4.96M (2024, +37.1%) → EGP 5.55M (2025, +11.8%) at 32.44% net margin."
     },
     {
-      growth: "+65.5%",
-      metric: "Gross Revenue Growth",
-      context: "Expanded through simultaneous case-volume growth (+27.1%) and average revenue per procedure optimization (+30.2%)."
+      growth: "+53.3%",
+      metric: "Full-Year Net Profit Growth (2-Yr)",
+      context: "+23.8% 2-year profit CAGR (FY 2023 → FY 2025), alongside +56.3% YoY profit growth to EGP 2,978,995 in H1 2025 multi-category audit."
     },
     {
-      growth: "314 → 399",
-      metric: "Documented Case Volume",
-      context: "Interventional procedures performed in H1 2025 vs H1 2024 (+27.1% procedural volume growth)."
+      growth: "EGP 43.54M",
+      metric: "3-Year Audited Revenue (+62.8%)",
+      context: "Annual revenue expanded from EGP 11.01M (2023) → EGP 14.61M (2024, +32.7%) → EGP 17.92M (2025, +22.7%; +27.6% CAGR)."
     },
     {
-      growth: "18,633 → 24,261",
-      metric: "Revenue / Case (EGP)",
-      context: "Average revenue generated per interventional procedure (+30.2%) via dynamic replacement-cost pricing adjustment."
+      growth: "689 → 795",
+      metric: "Annual Case Volume (2,160 Total)",
+      context: "FY 2025 grew +17.6% YoY (peak 96 cases in Aug 2025; Q4 2025 reached 250 cases & EGP 1.71M net profit, +116.5% vs Q4 2023)."
     },
     {
-      growth: "+65.5%",
-      metric: "Top-Line Revenue Expansion",
-      context: "Gross revenue expanded from EGP 5,850,791 to EGP 9,679,955 in official hospital financial statements."
+      growth: "15,983 → 22,544",
+      metric: "Avg Revenue / Case (EGP, +41.1%)",
+      context: "Average revenue per cardiology procedure rose +41.1% (2023→2025) through case-mix optimization and autonomous replacement-cost pricing."
     },
     {
-      growth: "~20%",
-      metric: "Hospital Revenue Contribution",
-      context: "Cath Lab operations contributed approximately 20% to the overall financial operating stability of Al-Obour Hospital."
+      growth: "+141.2%",
+      metric: "Physician-Referral Profit Growth",
+      context: "Net profit from physician-referred cases grew from EGP 2.12M (2023) → EGP 3.79M (2024) → EGP 5.11M (2025); Contract margin hit 44.31%."
     }
   ],
   trendData: [
-    { year: "2023", revenueStatus: "EGP 5,689,106", profitStatus: "Operational Stabilization", note: "Unit restructuring & inventory control initiation" },
-    { year: "2024", revenueStatus: "EGP 5,850,791", profitStatus: "EGP 1,905,803 (H1)", note: "Dynamic pricing introduced & waiting list modeled" },
-    { year: "2025", revenueStatus: "EGP 9,679,955 (+65.5%)", profitStatus: "EGP 2,978,995 (H1 Record)", note: "Record net profitability (+56.3% YoY)" }
+    { year: "2023 (Full Year)", revenueStatus: "EGP 11,012,035 (689 cases)", profitStatus: "EGP 3,618,264 (32.9%)", note: "Unit restructuring, billing controls & inventory stabilization" },
+    { year: "2024 (Full Year)", revenueStatus: "EGP 14,610,185 (+32.7%)", profitStatus: "EGP 4,960,083 (+37.1%)", note: "Third-Factor pricing & loss-making cases cut 9.87% → 1.78%" },
+    { year: "2025 (Full Year)", revenueStatus: "EGP 17,922,525 (+22.7%)", profitStatus: "EGP 5,545,651 (+11.8%)", note: "795 cases · Q4 peak EGP 1.71M profit · >EGP 4M 2026 target surpassed early" }
   ],
   growthDrivers: [
     {
-      title: "Dynamic Replacement-Cost Pricing",
-      detail: "Indexed consumable charges to real-time supplier replacement rates during currency devaluations, protecting contribution margins on surgical devices."
+      title: "Autonomous Pricing & Third-Factor Market Intelligence",
+      detail: "Tracked global macro, FX (31 → 70–71 parallel → 51 post-float), and customs conditions with direct pricing authority—adjusting tariffs proactively before purchase orders were issued."
     },
     {
-      title: "Optimized Private Case-Mix Prioritization",
-      detail: "Engaged leading interventional cardiologists to schedule elective private procedures during underutilized afternoon room blocks (+50% private volume growth)."
+      title: "Optimized Private & Contract Case-Mix",
+      detail: "Scaled Private revenue +103.7% (435 → 554 cases, cutting Private loss cases from 8.05% to 0.18%) and Contract profit to EGP 2.79M (+42.2% YoY, 44.87% margin) in FY 2025."
     },
     {
-      title: "Elimination of Post-Procedure Billing Leakage",
-      detail: "Mandated digital consumption sign-offs inside the operating room, ensuring 100% of stents, wires, and balloons were accurately billed to patients/insurance."
+      title: "Physician Referral Expansion (+141.2% Profit)",
+      detail: "Targeted cardiologist outreach generated 250% ROMI and more than doubled physician-referral profit from EGP 2.12M (2023) to EGP 5.11M (2025)."
     },
     {
-      title: "100% Invoice Audit Against Contracted Price Books",
-      detail: "Audited every supplier delivery invoice before treasury payment, stopping price discrepancies, erroneous surcharges, and unrecorded hospital liabilities."
+      title: "Elimination of Loss-Making Leakage & Invoice Audits",
+      detail: "Cut overall negative-profit cases from 9.87% (2023) to 1.78%–3.40%, audited 100% of vendor invoices, and quantified EGP 1.02M–5.26M in 3-year Waiting List opportunity."
     }
   ]
 };
 
 export const operatingUnderPressure = {
   title: "OPERATING UNDER PRESSURE",
-  subtitle: "Sustained Profitability (+56.3%) Despite >70% Rise in Operational Costs",
+  subtitle: "Sustained 3-Year Profit Growth (+53.3%) Despite +67.4% Cost Expansion & ~70% Consumable Inflation",
   contextFactors: [
-    { factor: "FX Shortage", description: "Severe foreign exchange scarcity constraining imports of cardiovascular consumables." },
-    { factor: "Currency Shock", description: "Official EGP floatation (-38%) with parallel currency spikes reaching 70–72 EGP/USD." },
-    { factor: "Import Disruption", description: "National distributor stock rationing and delayed medical clearance cycles." },
-    { factor: "Material Inflation", description: ">35% inflation in imported medical consumables and surging replacement costs." },
-    { factor: "Interest-Rate Pressure", description: "High capital borrowing costs tightening healthcare facility operating liquidity." },
-    { factor: "Supply Uncertainty", description: "Widespread cancellations in competitor hospitals due to missing catheters and stents." }
+    { factor: "FX Shortage", description: "Banks & CBE could not supply USD; severe FX scarcity disrupted import planning." },
+    { factor: "Parallel Peak (70–71)", description: "Official EGP 31 vs black-market peak EGP 70–71 before the 31 → 51 float landed mid-purchasing-cycle." },
+    { factor: "100% Imported / Customs", description: "Catheter essentials (stents, balloons) are 100% imported with zero local alternative, and cargo sat stuck at customs." },
+    { factor: "Material Inflation", description: "~70% price inflation on critical medical consumables and +45.1% cumulative avg cost/case expansion." },
+    { factor: "Interest & Energy Pressure", description: "+600 bps interest-rate shock alongside rising fuel, freight, and electricity operating costs." },
+    { factor: "Supply Uncertainty", description: "Widespread cancellations in competitor facilities due to missing stents, balloons, and catheters." }
   ],
   howIResponded: [
-    { strategy: "Procurement Timing", action: "Negotiated forward bulk volume contracts locking in critical consumable pricing prior to official devaluation announcements." },
-    { strategy: "Supplier Negotiation", action: "Instituted rigorous dual-sourcing across 30+ regional suppliers, completely eliminating single-point failure risks." },
+    { strategy: "Third-Factor Decision Model", action: "Replaced static reorder points with Consumption Rates + Reorder Points + Market Conditions, acting before shortages hit." },
+    { strategy: "Autonomous Pricing Authority", action: "Tracked global news, geopolitical shifts, currency spreads, and energy crises—making pricing and timing decisions directly." },
+    { strategy: "Total-Value Procurement", action: "Evaluated every purchase across 6 dimensions (benchmarks, replacement cost, lead times, demand/capital, reliability, compliance)—never lowest price alone." },
     { strategy: "Demand Planning", action: "Built procedure-linked replenishment models tied directly to consultant bookings, slashing emergency spot-purchasing by 40–60%." },
-    { strategy: "Inventory Control", action: "Governed consignment stocks via live barcode scanning, maintaining 100% availability for 50+ critical item codes." },
-    { strategy: "Cost Discipline", action: "Audited 100% of vendor invoices against contracted price books, preventing phantom distributor storage markups." },
-    { strategy: "Resource Allocation", action: "Prioritized Private category case mix (+50%) and capped recovery room buffer stock to 12 patients." },
-    { strategy: "Market Monitoring", action: "Continuously modeled replacement costs and aligned procedure tariffs to preserve solvency without reckless cost burden on patients." }
+    { strategy: "Inventory & Custody Control", action: "Governed stocks via custom barcode software and in-OR carts, maintaining 100% availability for 36+ consecutive months." },
+    { strategy: "6-Step Operating Loop", action: "Executed Anticipate → Plan → Source → Control → Deliver → Measure continuously to shield revenue and working capital." },
+    { strategy: "Cost & Margin Discipline", action: "Audited 100% of vendor invoices and eliminated billing leakage, maintaining 32.44% 3-year net margin across 2,160 cases." }
   ],
-  bottomLine: "+56.3% net profitability growth and zero procedure cancellations achieved despite >70% cost inflation."
+  bottomLine: "EGP 14.12M cumulative net profit (+53.3% 2-yr growth) and ZERO supply-failure cancellations across 36+ months despite +67.4% cumulative direct cost expansion."
 };

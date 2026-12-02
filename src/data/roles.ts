@@ -19,16 +19,16 @@ export const roleLenses: RoleLens[] = [
     subtitle: "Healthcare Operations Director • Business Operations • Supply Chain & Procurement",
     pitch: "A comprehensive executive presentation integrating multi-sector leadership across healthcare administration, departmental P&L turnaround, practical internal system building, and mission-critical supply chain governance.",
     focusAreas: [
-      "Clinical Unit Operations & Turnaround",
-      "End-to-End Medical Supply Chain & Consignments",
-      "Departmental P&L Stewardship (+56.3% Profit)",
-      "Internal Digital Systems Building (Zero Budget)",
-      "Performance Maintained Despite Macroeconomic Inflation (>70%)"
+      "Clinical Unit Operations & Turnaround (2,160 Audited Cases)",
+      "Third-Factor Supply Chain & Market Intelligence",
+      "Departmental P&L Stewardship (EGP 14.12M 3-Yr Profit)",
+      "Internal Digital Systems Building (~3,570 Hrs, EGP 0 Budget)",
+      "Resilience Under ~70% Consumable Inflation & FX Shocks"
     ],
     keyMetrics: [
-      { label: "Net Profit Growth", value: "+56.3%" },
-      { label: "Critical Stock Availability", value: "100%" },
-      { label: "Supply Cancellations", value: "Zero (30+ Mos)" },
+      { label: "3-Yr Net Profit", value: "EGP 14.12M" },
+      { label: "2-Yr Profit Growth", value: "+53.3%" },
+      { label: "Supply Cancellations", value: "Zero (36+ Mos)" },
       { label: "Operational Platforms Built", value: "4 Platforms" }
     ],
     targetPositions: "Healthcare Operations Director • General Manager • Business Operations Director",
@@ -40,18 +40,18 @@ export const roleLenses: RoleLens[] = [
     number: "01",
     title: "Healthcare Operations",
     subtitle: "Clinical Governance, Surgical Throughput & Hospital Unit Leadership",
-    pitch: "Over 5+ years directing a high-acuity Cardiac Catheterization Unit (Cath Lab) with 90–140 complex procedures per month. Championed patient throughput (+37.8%), synchronized cross-departmental flows (CCU, ICU, Operating Theatres), and achieved zero procedural cancellations across 30+ consecutive months.",
+    pitch: "Over 5+ years directing a high-acuity Cardiac Catheterization Unit (2,160 audited cardiology cases over 36 months; 90–140 total procedures/month). Delivered EGP 43.54M revenue and EGP 14.12M net profit (+53.3% 2-yr growth; +56.3% H1 2025 YoY), cut loss-making cases from 9.87% to 1.78%–3.40%, and achieved zero supply cancellations across 36+ consecutive months.",
     focusAreas: [
       "Cath Lab & Specialized Surgical Unit Direction",
       "Clinical Workflow Optimization & Turnaround",
-      "Capacity Planning & Scheduling (90–140 Cases/Mo)",
+      "Capacity Planning & Scheduling (2,160 Cases / 36 Mos)",
       "Cross-Functional Operational Oversight (~45 Personnel)",
-      "Clinical Consumables Governance (Catheters, Stents, Pacemakers)"
+      "Clinical Consumables Governance (100% Imported Stents/Balloons)"
     ],
     keyMetrics: [
-      { label: "Monthly Procedures", value: "90–140" },
-      { label: "Case Readiness", value: "~100%" },
-      { label: "Net Profit YoY", value: "+56.3%" },
+      { label: "3-Yr Audited Cases", value: "2,160" },
+      { label: "3-Yr Net Profit", value: "EGP 14.12M" },
+      { label: "2-Yr Profit / H1 YoY", value: "+53.3% / +56.3%" },
       { label: "Operational Oversight", value: "~45 Personnel" }
     ],
     targetPositions: "Healthcare Operations Director • Hospital Operations Manager • Cath Lab Operations Lead • Director of Clinical Services",
@@ -63,19 +63,19 @@ export const roleLenses: RoleLens[] = [
     number: "02",
     title: "Supply Chain",
     subtitle: "Medical Consignment Governance, Continuous Readiness & Vendor SLAs",
-    pitch: "Engineered high-reliability supply chains for cardiovascular surgical devices. Maintained 100% availability on 50+ critical codes across 30+ consecutive months without a single stockout, deploying dynamic consignment reconciliations, 1-Hour MAX vendor SLAs, and dual-sourcing contracts mitigating >70% inflation.",
+    pitch: "Pioneered 'The Third Factor' Decision Model (Consumption Rates + Reorder Points + Market Conditions) and 6-Step Loop (Anticipate → Plan → Source → Control → Deliver → Measure). Protected 100% imported consumables (zero local substitutes) through customs holds and FX shocks across 36+ consecutive months with ZERO supply disruptions across 2,160 clinical cases (EGP 43.54M revenue).",
     focusAreas: [
-      "Medical Consignment Stock Governance",
-      "Strategic Supplier Sourcing & Redundancy (30+ Partners)",
-      "Procedure-Linked Replenishment Modeling",
+      "The Third Factor Decision Model & Pre-PO Market Intelligence",
+      "6-Step Loop: Anticipate → Plan → Source → Control → Deliver → Measure",
+      "100% Imported Consumables & Customs Risk Mitigation",
       "Vendor Response SLAs (1-Hour MAX Emergency)",
       "Emergency Purchasing Reduction (40–60%)"
     ],
     keyMetrics: [
       { label: "Critical Stock Availability", value: "100%" },
-      { label: "Supply Disruptions", value: "ZERO (30+ Mos)" },
+      { label: "Supply Disruptions", value: "ZERO (36+ Mos)" },
       { label: "Emergency Orders", value: "-40% to -60%" },
-      { label: "Inflation Mitigated", value: ">70%" }
+      { label: "Cost Inflation Absorbed", value: "+67.4%" }
     ],
     targetPositions: "Supply Chain Manager • Materials Manager • Healthcare Supply Chain Lead • Director of Supply Chain",
     recommendedCvTitle: "Supply Chain Management CV",
@@ -132,17 +132,17 @@ export const roleLenses: RoleLens[] = [
     number: "05",
     title: "Business Operations & Management",
     subtitle: "Departmental P&L Stewardship, Margin Turnaround & Systemic Scaling",
-    pitch: "Turned the Cath Lab into the hospital's financial growth engine: delivered +56.3% net profit growth and +65.5% revenue expansion within 12 months. Mastered unit contribution economics, prevented billing leakage, and built custom operational platforms on zero external software budget.",
+    pitch: "Turned the Cath Lab into the hospital's growth engine across 36 audited months (2,160 cases): delivered EGP 43.54M revenue (+62.8%) and EGP 14.12M net profit (+53.3% 2-yr growth; +56.3% H1 2025 YoY) using the Three-Perspective Framework (Market + Business + Operation), autonomous pricing, and 4 internal platforms (~3,570 hrs) on EGP 0 budget.",
     focusAreas: [
-      "Departmental P&L Leadership & Margin Scaling",
-      "Revenue Cycle Management & Leakage Prevention",
-      "Cost Control & Budget Management",
-      "Operational Restructuring & Governance",
-      "Internal Operational Systems Building"
+      "3-Year P&L Stewardship (EGP 14.12M Profit / +53.3%)",
+      "Three-Perspective Decision Framework & Autonomous Pricing",
+      "Physician Referral Growth (+141.2% Profit; 250% ROMI)",
+      "Operational Restructuring & Leakage Cut (9.87% → 1.78%–3.40%)",
+      "Internal ERP Systems Building (~3,570 Hrs, EGP 0 Budget)"
     ],
     keyMetrics: [
-      { label: "Net Profit YoY", value: "+56.3%" },
-      { label: "Gross Revenue Growth", value: "+65.5%" },
+      { label: "3-Yr Net Profit", value: "EGP 14.12M" },
+      { label: "2-Yr Rev / Profit Growth", value: "+62.8% / +53.3%" },
       { label: "Software Budget", value: "EGP 0" },
       { label: "Hospital Contribution", value: "~20% Total" }
     ],

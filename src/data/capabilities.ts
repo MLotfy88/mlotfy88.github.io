@@ -45,9 +45,9 @@ export const capabilityDomains: CapabilityDomain[] = [
       "Revenue Cycle"
     ],
     evidence: [
-      "Delivered +56.3% YoY net profit growth (reaching record EGP 2,978,995 in H1 2025) and +65.5% revenue expansion.",
-      "Restructured billing cycles and SLA-based collection reviews, reducing outstanding balances by 20–30%.",
-      "Mitigated >70% operating cost inflation through strategic case-mix alignment and dynamic replacement-cost pricing."
+      "Delivered EGP 43.54M 3-year revenue and EGP 14.12M net profit (32.44% margin) across 2,160 audited cardiology cases (+53.3% 2-yr full-year profit growth; +56.3% YoY in H1 2025 audit).",
+      "Restructured billing cycles and SLA-based collection reviews, reducing outstanding balances by 20–30% and cutting negative-profit cases from 9.87% to 1.78%–3.40%.",
+      "Absorbed +67.4% cumulative direct cost expansion (~70% consumable inflation) via autonomous pricing authority and case-mix alignment."
     ]
   },
   {
@@ -66,9 +66,9 @@ export const capabilityDomains: CapabilityDomain[] = [
       "Supplier Negotiation"
     ],
     evidence: [
-      "Maintained 100% material stock availability across 3 consecutive fiscal years for 50+ critical cardiovascular item codes.",
-      "Slashed emergency spot purchasing by 40–60% by linking replenishment orders directly to scheduled case types.",
-      "Maintained ZERO supply-failure procedure cancellations across 30+ consecutive months."
+      "Applied 'The Third Factor' Decision Model (Consumption + Reorder Points + Market Conditions) to maintain 100% availability on 100% imported consumables across 3 fiscal years.",
+      "Slashed emergency spot purchasing by 40–60% via pre-PO market intelligence and 6-dimension Total-Value procurement decisions (never lowest quoted price alone).",
+      "Maintained ZERO supply-failure procedure cancellations across 36+ consecutive months despite customs delays and FX shocks (31 → 70–71 → 51)."
     ]
   },
   {

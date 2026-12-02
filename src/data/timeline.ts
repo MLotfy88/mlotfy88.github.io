@@ -23,12 +23,12 @@ export const timelineEvents: TimelineEvent[] = [
     organization: "Al-Obour Hospital",
     location: "Zagazig, Sharkia, Egypt",
     domain: "Healthcare",
-    summary: "Full operational, clinical workflow, departmental P&L, supply chain, and administrative oversight of ~45 personnel (5–10 direct management) across 90–140 monthly interventional procedures.",
+    summary: "Full operational, clinical workflow, departmental P&L, supply chain, and administrative oversight of ~45 personnel (5–10 direct management) across 2,160 audited cardiology cases (90–140 procedures/month operating range).",
     highlights: [
-      "Delivered +56.3% net profit growth and +65.5% revenue expansion (official hospital financial data: H1 2024 vs H1 2025)",
-      "Maintained 100% stock availability and zero procedure cancellations across 30+ consecutive months",
-      "Maintained operational performance despite >70% currency-driven price spikes on surgical consumables",
-      "Built 4 custom internal operational platforms using AI-assisted tools on zero external software budget"
+      "Delivered EGP 43.54M revenue (+62.8%) and EGP 14.12M net profit (+53.3% 2-yr growth; +56.3% H1 2025 YoY) across 36 audited months",
+      "Applied 'The Third Factor' model to maintain 100% stock availability on 100% imported consumables with zero cancellations across 36+ months",
+      "Absorbed +67.4% cumulative direct cost expansion (~70% inflation) via autonomous pricing & pre-PO market intelligence",
+      "Built 4 custom internal operational platforms (~3,570 dev hours) using AI-assisted tools on zero external software budget"
     ]
   },
   {

@@ -22,8 +22,8 @@ export const cvCatalog: CvItem[] = [
     pdfFile: "./cv/Mahmoud_Lotfy_CV_Executive_General.pdf",
     highlights: [
       "15+ years of verified multi-sector operational leadership (2008 – 2026)",
-      "+56.3% Cath Lab net profit and +65.5% gross revenue growth",
-      "Built 4 internal operational platforms using AI-assisted tools on EGP 0 external budget",
+      "EGP 43.54M revenue & EGP 14.12M net profit across 2,160 audited cases (+53.3% 2-yr profit growth)",
+      "Pioneered 'The Third Factor' decision model & built 4 ERP systems (~3,570 hrs) on EGP 0 budget",
       "Operational oversight across ~45 personnel (5–10 direct management)"
     ]
   },
@@ -37,9 +37,9 @@ export const cvCatalog: CvItem[] = [
     description: "Tailored specifically for healthcare administration, hospital operations, and specialized clinical unit management with rigorous clinical governance and throughput optimization.",
     pdfFile: "./cv/Mahmoud_Lotfy_CV_Healthcare_Operations.pdf",
     highlights: [
-      "+37.8% clinical procedure throughput growth (90–140 monthly procedures)",
-      "Zero procedure cancellations due to stock failure across 30+ consecutive months",
-      "3-tier patient intake tracking and digital registry deployment",
+      "2,160 audited cardiology cases over 36 months (90–140 monthly procedures; peak 96/mo)",
+      "Zero procedure cancellations due to stock failure across 36+ consecutive months",
+      "Cut negative-profit cases from 9.87% to 1.78%–3.40% and grew referral profit +141.2%",
       "Daily coordination with CCU, Anesthesia, and surgical consultant schedules"
     ]
   },
@@ -101,10 +101,10 @@ export const cvCatalog: CvItem[] = [
     description: "Centered on business scaling, departmental P&L leadership, cross-functional organizational alignment, unit cost analysis, and lean workflow institutionalization.",
     pdfFile: "./cv/Mahmoud_Lotfy_CV_Business_Operations.pdf",
     highlights: [
-      "+56.3% net profit expansion from H1 2024 to H1 2025 (official hospital financial statements)",
-      "+65.5% departmental gross revenue expansion over the same comparison period",
-      "EGP 0 external software expenditure through custom internal application engineering",
-      "Prevention of billing revenue leakage via mandatory post-procedure clinical checklists"
+      "EGP 14.12M cumulative 3-yr net profit (+53.3% 2-yr growth; +56.3% H1 2025 YoY)",
+      "EGP 43.54M cumulative 3-yr revenue (+62.8% growth; +27.6% CAGR across 2,160 cases)",
+      "Three-Perspective Decision Framework (Market + Business + Operation) & autonomous pricing",
+      "EGP 0 external software expenditure (~3,570 dev hrs) & 20–30% receivables reduction"
     ]
   },
   {

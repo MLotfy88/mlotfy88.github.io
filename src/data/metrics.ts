@@ -16,26 +16,26 @@ export interface SecondaryMetric {
 export const heroMetrics: HeroMetric[] = [
   {
     id: "profit-growth",
-    metric: "+56.3%",
-    value: "+56.3%",
-    label: "YoY Net Profitability Growth",
-    context: "Surged to EGP 2,978,995 in H1 2025 (vs EGP 1,905,803 in H1 2024), documented in official hospital financial records.",
-    detail: "Official Hospital Financial Data · H1 2025 vs H1 2024"
+    metric: "+53.3%",
+    value: "+53.3%",
+    label: "Full-Year Net Profit Growth (3-Yr)",
+    context: "FY 2023–2025 Cardiology Ledger (2,160 cases): EGP 3.62M → EGP 4.96M → EGP 5.55M (EGP 14.12M cumulative profit; +56.3% YoY in H1 2025 multi-category audit).",
+    detail: "FY 2023–2025 Audited Ledger · +23.8% CAGR"
   },
   {
     id: "monthly-procedures",
-    metric: "90–140",
-    value: "90–140",
-    label: "Monthly Procedures — Operating Range",
-    context: "Historical operating range · 399 documented cases in H1 2025 (~66/month average).",
-    detail: "Operating Range · 399 in H1 2025 (~66/mo)"
+    metric: "2,160",
+    value: "2,160",
+    label: "3-Yr Audited Cardiology Cases",
+    context: "36 consecutive months (FY 2023–2025, avg 60/mo, peak 96/mo in Aug 2025) within 90–140 monthly operational procedures.",
+    detail: "90–140 Procedures/Mo Operating Range"
   },
   {
     id: "cancellations-zero",
     metric: "ZERO",
     value: "ZERO",
     label: "Supply-Failure Cancellations",
-    context: "Zero procedural cancellations due to stock or supply failure sustained across 30+ consecutive months.",
+    context: "Zero procedural cancellations due to stock or supply failure sustained across 36+ consecutive months on 100% imported consumables.",
     detail: "Mission-Critical Reliability · Jan 2023 – Apr 2026"
   },
   {
@@ -59,35 +59,35 @@ export const heroMetrics: HeroMetric[] = [
     metric: "4 Systems",
     value: "4 Systems",
     label: "Operational Platforms Built",
-    context: "Built 4 custom internal operational platforms using AI-assisted development tools, with EGP 0 external software spend.",
+    context: "Built 4 custom internal operational platforms (~3,570 development hours) using AI-assisted tools, with EGP 0 external software spend.",
     detail: "Technology as an Operational Enabler"
   }
 ];
 
 export const secondaryMetrics: SecondaryMetric[] = [
   {
-    value: "100%",
-    label: "Critical Stock Availability",
-    context: "3 Fiscal Years · 50+ Critical Item Codes"
+    value: "EGP 43.54M",
+    label: "3-Year Audited Revenue",
+    context: "FY 2023–2025 (+62.8% growth; EGP 14.12M net profit at 32.44% margin)"
   },
   {
-    value: "+65.5%",
-    label: "Gross Revenue Expansion",
-    context: "H1 2024 to H1 2025 · EGP 5.85M to EGP 9.68M"
+    value: "100%",
+    label: "Critical Stock Availability",
+    context: "3 Consecutive Fiscal Years · 100% Imported Consumables"
   },
   {
     value: "40–60%",
     label: "Emergency Purchasing Reduction",
-    context: "Achieved via procedure-linked clinical replenishment modeling"
+    context: "Achieved via Third-Factor & procedure-linked replenishment modeling"
   },
   {
-    value: ">70%",
-    label: "Cost Inflation Mitigated",
-    context: "Performance maintained despite severe currency devaluations"
+    value: "+67.4%",
+    label: "Cost Inflation Absorbed",
+    context: "Cumulative direct cost absorbed across FX shocks (31→70–71→51) & ~70% inflation"
   },
   {
-    value: "6 Tools",
-    label: "Analytical Decision Models",
-    context: "Excel & Sheets reconciliation tools governing consignments, inventory, and pricing"
+    value: "+141.2%",
+    label: "Physician Referral Profit Growth",
+    context: "EGP 2.12M (2023) → EGP 5.11M (2025) · 250% ROMI"
   }
 ];

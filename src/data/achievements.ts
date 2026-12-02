@@ -25,92 +25,92 @@ export type Achievement = AchievementItem;
 export const achievementsData: AchievementItem[] = [
   {
     id: "fin-01-profit",
-    metric: "+56.3%",
-    title: "Net Profitability Growth",
+    metric: "+53.3%",
+    title: "3-Year Net Profitability Scaling (EGP 14.12M Total)",
     category: "Financial",
-    context: "H1 2025 vs H1 2024",
-    story: "Expanded departmental net profit to EGP 2,978,995 through strategic case-mix optimization, dynamic replacement pricing, and rigorous expense tracking.",
-    evidence: "Official Al-Obour Hospital Financial Audit Report (2023–2025)"
+    context: "FY 2023–2025 Complete Ledger (2,160 Cases)",
+    story: "Expanded annual net profit from EGP 3.62M (2023) → EGP 4.96M (2024, +37.1%) → EGP 5.55M (2025, +11.8%), totaling EGP 14.12M at a 32.44% margin (+56.3% YoY in H1 2025 multi-category audit).",
+    evidence: "Full 36-Month Cardiology Case Ledger & Hospital Financial Audit"
   },
   {
     id: "fin-02-revenue",
-    metric: "+65.5%",
-    title: "Gross Revenue Growth",
+    metric: "+62.8%",
+    title: "3-Year Revenue Expansion (EGP 43.54M Total)",
     category: "Financial",
-    context: "H1 2025 vs H1 2024",
-    story: "Drove revenue expansion by scaling case volume (+27.1%) while raising average revenue per procedure (+30.2%) via consumable package optimization.",
-    evidence: "Official Al-Obour Hospital Financial Audit Report (2023–2025)"
+    context: "FY 2023 → FY 2025 (+27.6% CAGR)",
+    story: "Scaled annual revenue from EGP 11.01M (2023) → EGP 14.61M (2024) → EGP 17.92M (2025), peaking at EGP 2.06M/month (Oct 2025) and EGP 4.93M in Q4 2025.",
+    evidence: "Full 36-Month Cardiology Case Ledger (N = 2,160 Cases)"
   },
   {
     id: "ops-01-throughput",
-    metric: "+37.8%",
-    title: "Monthly Procedural Throughput",
+    metric: "2,160",
+    title: "Audited Cardiology Cases Over 36 Months",
     category: "Operations",
-    context: "90 → 140 Procedures/Month",
-    story: "Scaled monthly clinical throughput from 90 to 140 procedures by eliminating intake bottlenecks, staggering nursing shifts, and halving room turnaround times.",
-    evidence: "Cath Lab Operational Log & Operating Room Scheduling Ledger"
+    context: "90–140 Procedures/Mo Range (Peak 96 Cases/Mo)",
+    story: "Directed daily clinical operations across 2,160 cardiology cases (60/mo avg, peaking at 96 in Aug 2025 & 250 in Q4 2025) within 90–140 monthly procedures and ~100% readiness.",
+    evidence: "Cath Lab 36-Month Operational Ledger & OR Scheduling Records"
   },
   {
     id: "ops-02-cancellations",
     metric: "ZERO",
     title: "Supply-Failure Procedure Cancellations",
     category: "Operations",
-    context: "30+ Consecutive Months",
-    story: "Maintained 0 procedure cancellations or delays caused by material stockouts across 30+ consecutive months of continuous high-acuity operations.",
+    context: "36+ Consecutive Months (Jan 2023 – Apr 2026)",
+    story: "Maintained 0 procedure cancellations or delays caused by material stockouts across 36+ consecutive months on 100% imported consumables with zero local substitutes.",
     evidence: "Clinical Governance & Surgical Incident Register"
   },
   {
     id: "sc-01-availability",
     metric: "100%",
-    title: "Critical Consumable Availability",
+    title: "Critical Consumable Availability (Third-Factor Model)",
     category: "Supply Chain",
-    context: "3 Consecutive Fiscal Years",
-    story: "Sustained continuous on-shelf availability for 50+ critical surgical item codes (catheters, balloon dilatation catheters, drug-eluting stents, guidewires).",
-    evidence: "Cath Lab Material Management Log & Annual Physical Audits"
+    context: "3 Consecutive Fiscal Years (EGP 29.42M Spend)",
+    story: "Applied 'The Third Factor' Decision Model (Consumption + Reorder Points + Market Conditions) and 6-Step Loop to sustain 100% stock availability through customs holds and FX shocks.",
+    evidence: "Cath Lab Material Management Log & TOWN-Profile Decision Framework"
   },
   {
     id: "sc-02-emergency-purchases",
     metric: "40–60%",
     title: "Reduction in Emergency Spot Purchasing",
     category: "Supply Chain",
-    context: "Procurement Variance Review",
-    story: "Slashed high-premium emergency purchasing by 40–60% by linking replenishment orders directly to scheduled case types and consultant bookings.",
+    context: "Pre-PO Market Intelligence & Forecasting",
+    story: "Slashed high-premium emergency purchasing by 40–60% by linking replenishment orders directly to scheduled case types and acting on market signals before PO issuance.",
     evidence: "Procurement Variance & Emergency Order Audit Records"
   },
   {
     id: "proc-01-inflation",
-    metric: ">70%",
-    title: "Cost Inflation Mitigated",
+    metric: "+67.4%",
+    title: "Cumulative Direct Cost Inflation Absorbed",
     category: "Procurement",
-    context: "Egypt Currency Floatation Period",
-    story: "Successfully mitigated sharp currency devaluation spikes (EGP float from ~30.9 to ~48-50 per USD) and >35% consumable inflation through advance volume commitments.",
-    evidence: "Executive Macroeconomic Response Review & Supplier Contracts"
+    context: "FX 31 → 70–71 Parallel → 51 Float (~70% Inflation)",
+    story: "Held autonomous pricing authority and evaluated purchases as 6-dimension Total-Value Decisions (not lowest price), protecting 32.44% net margin amid ~70% imported consumable inflation.",
+    evidence: "36-Month Cost Audit & Macroeconomic Response Review"
   },
   {
     id: "perf-01-romi",
-    metric: "+50%",
-    title: "Private Case-Mix Growth (+50%)",
+    metric: "+141.2%",
+    title: "Physician-Referred Profit Growth (250% ROMI)",
     category: "Performance",
-    context: "Physician Referral Strategy",
-    story: "Targeted physician relationship and referral coordination expanded elective Private category volume by +50% YoY, optimizing afternoon procedural capacity.",
-    evidence: "Physician Referral Registry & Procedural Log"
+    context: "EGP 2.12M (2023) → EGP 5.11M (2025)",
+    story: "Targeted cardiologist outreach generated 250% ROMI, expanded physician-referred profit +141.2%, doubled Private revenue (+103.7%), and lifted Contract profit to EGP 2.79M (44.87% margin).",
+    evidence: "36-Month Physician Referral Registry & Category Ledger"
   },
   {
     id: "gov-01-sla",
     metric: "1 Hour MAX",
-    title: "Emergency Vendor Response SLA",
+    title: "Emergency Vendor Response SLA & Leakage Control",
     category: "Governance",
-    context: "Imaging Equipment Contract",
-    story: "Directly negotiated 1-Hour MAX emergency response SLA with primary imaging equipment supplier, securing 100% lab uptime and zero unplanned shutdowns.",
-    evidence: "Biomedical Maintenance Agreement & Equipment Service Log"
+    context: "Loss Cases Cut 9.87% → 1.78%–3.40%",
+    story: "Negotiated 1-Hour MAX imaging vendor SLA for 100% uptime, cut negative-profit cases from 9.87% (2023) to 1.78% (2024) and 3.40% (2025) (Private: 8.05% → 0.18%), and quantified EGP 1.02M–5.26M Waiting List gap.",
+    evidence: "Biomedical Service Log & 3-Year Case Margin Audit"
   },
   {
     id: "dig-01-software",
     metric: "EGP 0",
-    title: "Software Budget for 4 Custom Platforms",
+    title: "Software Budget for 4 Custom Platforms (~3,570 Hrs)",
     category: "Digital",
-    context: "Custom Operational Systems",
-    story: "Built 4 standalone operational web applications and 6 analytical Excel models on an external software budget of exactly EGP 0.",
+    context: "Custom Operational ERP Ecosystem",
+    story: "Built 4 standalone operational web/desktop applications (~3,570 development hours) and 6 analytical Excel models on an external software budget of exactly EGP 0.",
     evidence: "Production Systems Architecture & Internal Platforms"
   },
   {

@@ -67,16 +67,16 @@ export const rolesData: Record<string, RoleData> = {
     roleBadge: "Target Role: Healthcare Operations Director",
     subtitle: "High-Volume Cath Lab Leadership · Clinical Workflow Turnaround · Zero-Failure Supply Governance",
     valueProposition:
-      "Managed end-to-end operations of a high-volume Cardiac Catheterization Unit (operating range 90–140 procedures/month; averaging ~66 complex cases/mo), delivering +56.3% YoY net profit growth while maintaining ZERO supply failures across 30+ months — under >70% macroeconomic cost inflation.",
+      "Managed end-to-end operations of a high-volume Cardiac Catheterization Unit across 36 consecutive months (2,160 audited cardiology cases; 90–140 procedures/month operational range), delivering EGP 43.54M revenue and EGP 14.12M net profit (+53.3% 2-yr profit growth; +56.3% H1 2025 YoY) while maintaining ZERO supply failures across 36+ months.",
     executiveSummary:
-      "Over 5+ years leading specialized clinical operations at Al-Obour Hospital, I unified administrative oversight, nursing workflows, and supply chain governance for a high-acuity interventional unit. By instituting procedure-linked consumable forecasting, strict financial controls, and custom frontline digital tools, I transformed the department into the hospital's primary financial and clinical anchor (~20% of total revenue).",
+      "Over 5+ years leading specialized clinical operations at Al-Obour Hospital, I unified administrative oversight, nursing workflows, and supply chain governance for a high-acuity interventional unit. By instituting 'The Third Factor' decision model, procedure-linked forecasting, and custom frontline digital tools (~3,570 dev hrs), I transformed the department into the hospital's primary financial and clinical anchor (~20% of total revenue).",
     cvPdf: "./cv/Mahmoud_Lotfy_CV_Healthcare_Operations.pdf",
     cvTitle: "Healthcare Operations CV (PDF)",
     metrics: [
-      { label: "Net Profit Growth YoY", value: "+56.3%", note: "H1 2025 vs H1 2024 · Official Hospital Financial Data", highlight: true },
-      { label: "Revenue Growth YoY", value: "+65.5%", note: "H1 2024 to H1 2025 · EGP 5.85M to EGP 9.68M", highlight: true },
-      { label: "Supply Failure Cancellations", value: "ZERO", note: "Jan 2023 – Apr 2026 · 30+ Consecutive Months", highlight: true },
-      { label: "Monthly Procedures — Operating Range", value: "90–140", note: "Historical operating range; 399 documented cases in H1 2025 (~66/mo)" },
+      { label: "3-Yr Net Profit (2,160 Cases)", value: "EGP 14.12M", note: "FY 2023–2025 Audited Ledger · +53.3% 2-yr growth (+56.3% H1 2025 YoY)", highlight: true },
+      { label: "3-Yr Audited Revenue", value: "EGP 43.54M", note: "FY 2023→2025 (+62.8% growth; +27.6% CAGR)", highlight: true },
+      { label: "Supply Failure Cancellations", value: "ZERO", note: "Jan 2023 – Apr 2026 · 36+ Consecutive Months", highlight: true },
+      { label: "Clinical Volume (36 Mos)", value: "2,160 Cases", note: "90–140 total procedures/mo operating range; peak 96 cardiology cases in Aug 2025" },
       { label: "Operational Oversight", value: "~45 Personnel", note: "Direct management of 5–10 accounting/operations staff, with broader operational oversight across ~45 personnel" },
       { label: "Equipment Readiness", value: "100%", note: "Zero unplanned imaging shutdowns; 1-Hour MAX vendor emergency SLA" }
     ],
@@ -105,14 +105,14 @@ export const rolesData: Record<string, RoleData> = {
       },
       {
         id: "profit-under-pressure",
-        title: "Delivering +56.3% Net Profit Under Severe Cost Inflation",
-        subtitle: "Margin Protection and Case-Mix Optimization",
-        problem: "Between 2023 and 2025, macroeconomic currency devaluations drove imported medical consumable costs up by +69.9%. Without aggressive operational intervention, departmental operating margins would have collapsed into net losses.",
-        whatISaw: "Pricing schedules were static and unlinked to replacement costs. Low-margin subsidized procedures were consuming peak-hour room capacity, while higher-value Private cases lacked dedicated operational scheduling.",
-        whatIDid: "Introduced dynamic replacement-cost pricing models, audited 100% of vendor invoices against contracted master price books, and prioritized afternoon capacity for Private category cases (+50% growth). Concurrently established a structured physician referral coordination framework that drove +50% growth in Private elective cases, optimizing departmental operating returns.",
-        whatIBuilt: "Real-time P&L variance tracker in Excel and executive board reporting dashboards monitoring case contribution margins daily.",
-        result: "Achieved record net profit of EGP 2,978,995 in H1 2025 (+56.3% YoY growth), expanded gross revenues by +65.5%, and grew procedure volume by +27.1%.",
-        demonstrates: "P&L stewardship, financial discipline, commercial healthcare strategy, and crisis resilience."
+        title: "Delivering +53.3% Full-Year Profit Growth (EGP 14.12M) Under Inflation",
+        subtitle: "Autonomous Pricing Authority, Margin Protection & Case-Mix Optimization",
+        problem: "Between 2023 and 2025, Egypt's FX shocks (31 official vs. 70–71 parallel → 51 post-float) drove ~70% inflation on 100% imported medical consumables (+67.4% cumulative direct cost expansion). Without proactive intervention, departmental operating margins would have collapsed.",
+        whatISaw: "Pricing schedules were static, negative-profit cases stood at 9.87% in 2023, and Waiting List cases consumed peak room capacity below consumable cost.",
+        whatIDid: "Exercised autonomous pricing authority tied to global/FX market intelligence, audited 100% of vendor invoices, scaled Private revenue +103.7% (cutting Private loss cases from 8.05% to 0.18%), grew Contract margin to 44.31%, and expanded physician-referred profit +141.2%.",
+        whatIBuilt: "Real-time P&L variance tracker in Excel and executive board reporting dashboards monitoring case contribution margins across 2,160 clinical cases.",
+        result: "Delivered EGP 14.12M 3-year net profit (32.44% margin): EGP 3.62M (2023) → EGP 4.96M (2024) → EGP 5.55M (2025) (+53.3% 2-yr growth; +56.3% YoY in H1 2025 multi-category audit).",
+        demonstrates: "P&L stewardship, autonomous pricing authority, financial discipline, and crisis resilience."
       }
     ],
     digitalEnabler: {
@@ -158,10 +158,10 @@ export const rolesData: Record<string, RoleData> = {
         location: "Zagazig, Sharkia, Egypt",
         summary: "Full administrative, financial, clinical workflow, and supply chain leadership of the specialized Cardiac Catheterization Unit.",
         highlights: [
-          "+56.3% YoY net profit growth; +65.5% gross revenue expansion (H1 2024 vs H1 2025)",
-          "Zero procedure cancellations due to supply failure across 30+ consecutive months",
+          "EGP 43.54M revenue (+62.8%) & EGP 14.12M net profit (+53.3% 2-yr growth; +56.3% H1 2025 YoY) across 2,160 cases",
+          "Zero procedure cancellations due to supply failure across 36+ consecutive months on 100% imported consumables",
           "Operational oversight of ~45 personnel (5–10 direct management) across 90–140 procedures/month",
-          "Built 4 internal operational platforms using AI-assisted tools on zero external software budget"
+          "Built 4 internal operational platforms (~3,570 dev hrs) using AI-assisted tools on zero external software budget"
         ]
       },
       {
@@ -197,18 +197,18 @@ export const rolesData: Record<string, RoleData> = {
     roleBadge: "Target Role: Supply Chain Manager",
     subtitle: "Demand Forecasting · Consignment Governance · 1-Hour Emergency SLAs · Zero Disruptions",
     valueProposition:
-      "Built and managed a procedure-linked demand forecasting model that reduced emergency purchasing by 40–60%, maintained 100% stock availability across 3 fiscal years, and achieved ZERO supply disruptions for 30+ consecutive months — in a high-value medical consumables environment under >70% cost inflation.",
+      "Pioneered 'The Third Factor' Supply Model (Consumption Rates + Reorder Points + Market Conditions) and 6-Step Loop (Anticipate → Plan → Source → Control → Deliver → Measure). Cut emergency purchasing by 40–60%, maintained 100% stock availability across 3 fiscal years, and achieved ZERO supply disruptions for 36+ consecutive months on 100% imported consumables.",
     executiveSummary:
-      "Specialized in high-reliability supply chain management for mission-critical medical consumables (drug-eluting stents, PTCA balloon catheters, pacemakers, introducer sheaths). By deploying calibrated safety stock levels, procedure-linked replenishment models, and strict vendor SLA contracts, I prevented stockouts and shielded clinical operations from extreme currency shocks.",
+      "Specialized in high-reliability supply chain management where stents and balloons are 100% imported with zero local alternative. Combining pre-PO Market Intelligence (FX, customs bottlenecks, lead-time shifts) with procedure-linked replenishment and 1-Hour MAX vendor SLAs, I protected 2,160 clinical cases (EGP 43.54M revenue) without a single stockout.",
     cvPdf: "./cv/Mahmoud_Lotfy_CV_Supply_Chain.pdf",
     cvTitle: "Supply Chain Management CV (PDF)",
     metrics: [
-      { label: "Supply Disruptions", value: "ZERO", note: "Jan 2023 – Apr 2026 · 30+ Consecutive Months", highlight: true },
-      { label: "Emergency Purchasing Reduction", value: "40–60%", note: "Transitioned from ad-hoc spot purchasing to scheduled weekly replenishment", highlight: true },
-      { label: "Critical Stock Availability", value: "100%", note: "3 Fiscal Years · 50+ Critical Surgical Item Codes", highlight: true },
+      { label: "Supply Disruptions", value: "ZERO", note: "Jan 2023 – Apr 2026 · 36+ Consecutive Months", highlight: true },
+      { label: "Emergency Purchasing Reduction", value: "40–60%", note: "Third-Factor forecasting replacing ad-hoc spot purchasing", highlight: true },
+      { label: "Critical Stock Availability", value: "100%", note: "3 Fiscal Years · 100% Imported Consumables (Zero Local Substitutes)", highlight: true },
       { label: "Vendor Emergency Response SLA", value: "1 Hour MAX", note: "Contractually enforced response time for specialized surgical sizes" },
-      { label: "Physical vs Ledger Accuracy", value: "100%", note: "Zero stock discrepancy across 50+ critical surgical item codes" },
-      { label: "Cost Inflation Mitigated", value: ">70%", note: "Performance maintained despite severe currency devaluations" }
+      { label: "3-Yr Direct Spend Governed", value: "EGP 29.42M", note: "Across 2,160 audited cardiology clinical cases" },
+      { label: "Cost Inflation Absorbed", value: "+67.4%", note: "Performance maintained across FX 31 → 70–71 parallel → 51 float" }
     ],
     stories: [
       {
@@ -447,10 +447,10 @@ export const rolesData: Record<string, RoleData> = {
     cvPdf: "./cv/Mahmoud_Lotfy_CV_Business_Operations.pdf",
     cvTitle: "Business Operations CV (PDF)",
     metrics: [
-      { label: "Net Profit Growth YoY", value: "+56.3%", note: "H1 2025 vs H1 2024 · Official Hospital Financial Data", highlight: true },
-      { label: "Revenue Growth YoY", value: "+65.5%", note: "Gross revenue grew from EGP 5.85M to EGP 9.68M", highlight: true },
+      { label: "3-Yr Net Profit (2,160 Cases)", value: "EGP 14.12M", note: "FY 2023–2025 Audited Ledger · +53.3% 2-yr growth (+56.3% H1 2025 YoY)", highlight: true },
+      { label: "3-Yr Revenue (+62.8%)", value: "EGP 43.54M", note: "FY 2023 EGP 11.01M → FY 2024 EGP 14.61M → FY 2025 EGP 17.92M", highlight: true },
       { label: "Hospital Revenue Share", value: "~20%", note: "Contributing approximately 20% of facility revenue with steady operating margins" },
-      { label: "Operational Platforms", value: "4 Systems", note: "Production web platforms built on zero external software budget", highlight: true },
+      { label: "Operational Platforms", value: "4 Systems", note: "Production web platforms (~3,570 dev hrs) built on EGP 0 external budget", highlight: true },
       { label: "Personnel Oversight", value: "~45 Personnel", note: "Direct management of 5–10 staff, broader oversight of ~45 personnel" },
       { label: "Analytical Engines", value: "6 Modules", note: "Custom Excel and Sheets analytical decision models" }
     ],
@@ -537,9 +537,9 @@ export const rolesData: Record<string, RoleData> = {
         location: "Zagazig, Sharkia, Egypt",
         summary: "P&L ownership, clinical operations, staff leadership (~45 personnel), and strategic growth.",
         highlights: [
-          "+56.3% YoY net profit growth; +65.5% gross revenue growth (verified H1 2024 vs H1 2025 financials)",
+          "EGP 43.54M revenue & EGP 14.12M net profit (+53.3% 2-yr growth; +56.3% H1 2025 YoY) across 2,160 audited cases",
           "Department accounts for ~20% of total hospital revenue stability",
-          "Built 4 internal operational platforms using AI-assisted tools on zero external software budget"
+          "Built 4 internal operational platforms (~3,570 dev hrs) using AI-assisted tools on zero external software budget"
         ]
       },
       {

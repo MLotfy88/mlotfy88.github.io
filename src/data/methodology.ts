@@ -54,15 +54,15 @@ export const methodologySteps: MethodologyStep[] = [
     action: "Track objective operational and financial performance.",
     description: "Establish objective KPI visibility across utilization, case contribution margins, inventory variances, and supplier SLAs.",
     tools: "Daily Operations Dashboards, Financial Variance Reviews, Cycle Counts, Supplier Scorecards.",
-    evidence: "Generated documented departmental statements proving +56.3% net profit growth and 100% material stock availability."
+    evidence: "Generated documented 36-month ledger proving EGP 14.12M net profit (+53.3% 2-yr growth; +56.3% H1 2025 YoY) and 100% stock availability."
   },
   {
     stepNumber: 7,
     name: "IMPROVE",
     action: "Institutionalize continuous improvement through measured results.",
-    description: "Continuously refine reorder thresholds, optimize case mix, and renegotiate supplier agreements based on real variance data.",
-    tools: "Quarterly Supplier Tendering, Case-Mix Reviews, Quality Retrospectives.",
-    evidence: "Sustained zero supply cancellations across 30+ consecutive months despite macroeconomic cost headwinds."
+    description: "Continuously refine reorder thresholds, apply Third-Factor market intelligence, and renegotiate supplier agreements based on real variance data.",
+    tools: "Quarterly Supplier Tendering, 6-Step Loop (Anticipate → Plan → Source → Control → Deliver → Measure), Quality Retrospectives.",
+    evidence: "Sustained zero supply cancellations across 36+ consecutive months despite 100% imported customs bottlenecks and ~70% inflation."
   }
 ];
 
@@ -84,5 +84,9 @@ export const corePrinciples = [
   {
     title: "Leadership Through Presence & Empathy",
     description: "You cannot optimize a clinical operating theater or a factory floor from an air-conditioned corner office. True operational authority is earned by standing beside your nurses, technicians, and team during high-pressure crises."
+  },
+  {
+    title: "The Third Factor: Market Conditions as an Operating Input",
+    description: "Classic supply models (Consumption Rates + Reorder Points) work only in stable markets. In volatile economies, adding Market Conditions (FX, customs bottlenecks, energy/geopolitical shifts) plus autonomous pricing turns supply chain management into a pre-PO strategic advantage."
   }
 ];

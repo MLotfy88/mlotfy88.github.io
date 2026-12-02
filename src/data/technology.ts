@@ -39,7 +39,7 @@ export const softwarePlatforms: SoftwarePlatform[] = [
     solution: "Built a real-time web application with hardware barcode scanning, batch-level tracking, automated reorder triggers, and weekly ledger reconciliation.",
     technology: "Web-based application, barcode scanner integration, local database architecture.",
     operationalPurpose: "Eliminate stockouts, enforce consignment custody, and prevent unrecorded hospital liabilities.",
-    impact: "100% material stock availability, zero procedure cancellations, and 40–60% reduction in emergency purchasing across 30+ months."
+    impact: "100% material stock availability, zero procedure cancellations, and 40–60% reduction in emergency purchasing across 36+ months."
   },
   {
     id: "system-02-cash-accounting",
@@ -65,7 +65,7 @@ export const softwarePlatforms: SoftwarePlatform[] = [
     solution: "Designed a unified data model linking patient case volume, consumable consumption run-rates, physician referrals, and procedure margins.",
     technology: "Relational data modeling, interactive analytical dashboards, variance calculation engines.",
     operationalPurpose: "Provide management with real-time decision support and instant visibility into cost overruns.",
-    impact: "Created the department's trusted Single Source of Truth, directly guiding the operational reforms that expanded net profit by +56.3%."
+    impact: "Created the department's trusted Single Source of Truth across 2,160 audited cases, guiding +53.3% full-year net profit growth (EGP 14.12M cumulative)."
   },
   {
     id: "system-04-nursing-kpis",
@@ -88,7 +88,7 @@ export const excelSystems: ExcelSystem[] = [
     name: "Financial Management Module",
     purpose: "P&L tracking, procedure margin simulator, and expense variance analysis.",
     features: "Automated dynamic pivot models, replacement-cost pricing algorithms, and expense overrun triggers.",
-    impact: "Tracked departmental P&L weekly and guided pricing models that expanded net profit by +56.3%."
+    impact: "Tracked departmental P&L weekly and guided pricing models that expanded full-year net profit by +53.3% (EGP 3.62M → 4.96M → 5.55M)."
   },
   {
     number: 2,
